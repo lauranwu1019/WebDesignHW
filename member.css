@@ -1,0 +1,49 @@
+body { background:var(--cream); }
+
+.member-header { display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:960px;margin:auto;padding:16px 24px; }
+.member-header a { text-decoration:none;color:var(--green); }
+.member-brand { font-size:24px;font-weight:750; }
+.member-brand small { display:block;font-size:13px;font-weight:500; }
+.register-card { max-width:730px;margin:16px auto 52px;padding:40px 30px 36px;border:1px solid #8a8a8a;border-radius:18px;background:white; }
+.register-card h1,.register-card h2 { text-align:center; }
+.register-card h1 { margin:0 0 28px;color:#333;font-size:22px;line-height:normal; }
+.register-card h2 { margin:0 0 18px;font-size:18px; }
+#quickTitle { margin-bottom:20px;color:#333;line-height:normal; }
+.narrow { max-width:486px;margin:auto; }
+.member-note { margin:4px 0 24px;text-align:center;color:var(--muted); }
+
+.social-list { display:flex;flex-direction:column;gap:12px; }
+.social-btn { display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;border:1px solid transparent;border-radius:4px;color:white;font-size:16px;font-weight:500; }
+.social-btn svg { width:24px;height:24px;flex:none; }
+.social-btn:hover { filter:brightness(.94); }
+.social-btn.google { background:white;color:#333;border-color:#dcdcdc; }
+.social-btn.facebook { background:#1877f2; }
+.social-btn.line { background:#06c755; }
+.social-btn.apple { background:#000; }
+#social-status:empty { display:none; }
+.divider { display:flex;align-items:center;gap:24px;margin:30px -12px 26px;color:#333;font-size:14px;line-height:normal; }
+.divider::before,.divider::after { content:"";flex:1;height:1px;background:#8a8a8a; }
+
+.field { margin-bottom:18px; }
+.title { display:block;margin-bottom:6px;font-weight:700; }
+.field .entry { width:100%;min-height:44px;padding:8px 12px;border:1px solid #b7b8aa;border-radius:4px;background:white;color:var(--ink); }
+.field .entry[aria-invalid="true"] { border-color:#a52d2d; }
+.error { margin:4px 0;color:#a52d2d;font-size:.875rem; }
+.radio-group { display:flex;flex-wrap:wrap;gap:20px; }
+.radio-group label { display:inline-flex;align-items:center;gap:8px; }
+.radio-group input,.agree input { accent-color:var(--green); }
+.phone-row { display:flex; }
+.phone-prefix { display:grid;place-items:center;padding:0 12px;border:1px solid #b7b8aa;border-right:0;border-radius:4px 0 0 4px;background:var(--cream); }
+.phone-row .entry { min-width:0;border-radius:0 4px 4px 0; }
+.agreements { margin:26px 0; }
+.agree { display:flex;align-items:baseline;gap:8px;margin-bottom:10px; }
+.agree input { flex:none; }
+.agree a { color:var(--green); }
+.marketing { margin-top:18px; }
+.submit { width:100%; }
+.member-actions { display:flex;flex-wrap:wrap;gap:10px;margin-top:16px; }
+.register-card summary { cursor:pointer;margin-top:12px; }
+
+@media (max-width:760px) {
+  .register-card { margin:12px 16px 36px;padding:26px 18px; }
+}

@@ -1,0 +1,92 @@
+.filters { display:flex;gap:8px;margin:22px 0 }
+.filter { border:1px solid var(--line);border-radius:30px;background:transparent;padding:6px 15px;color:var(--muted);font-size:14px;white-space:nowrap;min-height:38px }
+.filter.active { background:var(--green);border-color:var(--green);color:white }
+.product { min-width:0 }
+.product-label { position:absolute;left:12px;top:12px;background:#fffefb;padding:3px 9px;font-size:12px;color:#6c6d5c }
+.product h3 { font-size:16px;font-weight:600;margin:12px 0 2px }
+.product p { font-size:13px;margin:0;color:var(--muted) }
+.product-bottom { display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:10px }
+.price { color:var(--orange);font-size:20px;font-weight:650 }
+.price small { font-size:12px;margin-right:4px }
+.product button { background:white;border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:14px;color:var(--green);min-height:40px }
+.product button:hover { border-color:var(--green);background:var(--pale) }
+
+@media (max-width:700px) {
+  .filters { margin-block:18px; }
+  .filter { padding:6px 12px; }
+  .product-bottom { flex-wrap:wrap;gap:4px; }
+  .product button { padding:4px 8px; }
+}
+body {background:#fff;color:#343434}
+.shop-header {background:#fbf4e5}
+.shop-main {max-width:1200px;margin:auto;display:flex;justify-content:center;align-items:center;min-height:74px;position:relative}
+.shop-brand {text-decoration:none;text-align:center;color:#d6612d;line-height:1.2}
+.shop-brand b {font-family:serif;font-size:28px;letter-spacing:2px}
+.shop-brand small {display:block;font-size:11px;letter-spacing:2px}
+.menu-icon,.cart-icon {display:none;background:none;border:0;font-size:23px;color:#444}
+.shop-nav {display:flex;justify-content:center;align-items:center;gap:35px;min-height:50px}
+.shop-nav a {text-decoration:none;color:#383838;font-size:14px;background:none;border:0}
+.shipping {text-align:center;background:#d85c24;color:white;padding:7px;font-size:16px;font-weight:700}
+.shipping strong {font-size:27px}
+.banner {min-height:400px;background:#f8f1e2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;padding:40px 16px}
+.banner p {font-size:14px;letter-spacing:4px;color:#78945e}
+.farm-mark {display:grid;place-items:center;background:#76a75f;color:#fbf5e8;width:130px;height:130px;border-radius:46%;font-family:serif;font-size:88px;line-height:1;margin:6px 0}
+.banner h1 {font-family:serif;color:#538240;letter-spacing:4px;font-size:35px;margin:12px 0}
+.banner>span {font-size:15px;color:#777}
+.shop-cta {background:#d65e28;border:0;border-radius:3px;color:white;font-weight:700;padding:10px 24px;margin-top:24px;min-height:44px}
+.cloud {position:absolute;border-radius:50%;background:#fff;width:130px;height:45px;opacity:.8}
+.cloud:before,.cloud:after {content:"";position:absolute;background:#fff;border-radius:50%;width:65px;height:65px;top:-22px;left:18px}
+.cloud:after {left:65px;width:52px;height:52px;top:-10px}
+.cloud-a {top:70px;left:12%}
+.cloud-b {right:10%;bottom:70px}
+.catalog {max-width:1150px;margin:0 auto;padding:40px 24px}
+.catalog-title {text-align:center;color:#537e46;border-bottom:1px solid #e1e1d4;padding:12px 0 22px}
+.catalog-title span {font-size:13px;letter-spacing:2px}
+.catalog-title h2 {font-family:serif;font-size:28px;margin:7px 0}
+.catalog-title p {font-size:14px;color:#777;margin:0}
+.catalog .filters {justify-content:center;flex-wrap:wrap}
+.catalog .product-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px}
+.catalog .product-image {aspect-ratio:1;background:#f6f6f4;position:relative;overflow:hidden}
+.catalog .product h3 {font-size:14px;line-height:1.6;font-weight:700}
+.catalog .product p {font-size:12px}
+.catalog .price {font-size:16px;color:#dc5c2a}
+.catalog .product button {font-size:13px;border-color:#d5d5d5}
+.shop-footer {text-align:center;background:#f8f2e7;padding:35px;color:#777;font-size:13px}
+.shop-footer b {color:#d65d27;font-size:23px}
+@media(max-width:700px) {
+  .shop-main {min-height:64px;justify-content:center}
+  .shop-brand b {font-size:23px}
+  .menu-icon,.cart-icon {display:block;position:absolute;top:15px}
+  .menu-icon {left:18px}
+  .cart-icon {right:18px}
+  .shop-nav {display:none;flex-direction:column;gap:0;padding:8px}
+  .shop-nav.open {display:flex}
+  .shop-nav a {padding:10px}
+  .shipping {font-size:14px;padding:5px}
+  .shipping strong {font-size:21px}
+  .banner {min-height:345px}
+  .banner p {font-size:12px;letter-spacing:2px}
+  .banner h1 {font-size:27px;letter-spacing:2px}
+  .farm-mark {width:110px;height:110px;font-size:72px}
+  .cloud-a {left:-35px;top:55px}
+  .cloud-b {right:-40px;bottom:50px}
+  .catalog {padding:25px 14px}
+  .catalog-title h2 {font-size:24px}
+  .catalog .filters {justify-content:flex-start}
+  .catalog .product-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+}
+.product-photo {width:100%;height:100%}
+.shop-cta {text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.cart-icon {display:block;position:absolute;right:0;top:18px;font-size:14px;min-height:40px}
+@media(max-width:700px) {
+  .cart-icon {right:12px;top:12px;font-size:12px}
+}
+@media(max-width:700px) {
+  .catalog .filters {gap:7px;overflow:visible}
+  .catalog .product-bottom button {white-space:nowrap}
+}
+.cart-feedback:empty {display:none}
+.cart-feedback {position:fixed;z-index:10;right:16px;bottom:max(16px,env(safe-area-inset-bottom));max-width:calc(100vw - 32px);padding:10px 16px;border-radius:6px;background:#234b3c;color:#fff;box-shadow:0 4px 14px #192a2033;pointer-events:none}
+.cart-icon{text-decoration:none}
+
+.catalog-member { margin-top:12px; }

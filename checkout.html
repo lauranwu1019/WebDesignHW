@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>高品質｜購物車與結帳</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="product-photos.css">
+  <link rel="stylesheet" href="checkout.css">
+  <script src="cart-data.js" defer></script>
+  <script src="member-state.js" defer></script>
+  <script src="checkout.js" defer></script>
+</head>
+<body>
+  <main id="checkout-page">
+    <div class="checkout-shell">
+      <div class="checkout-bar">
+        <a class="return-shop" id="back-to-shop" href="index.html#products">‹ 返回商城</a>
+        <span class="checkout-kicker">高品質｜結帳</span>
+      </div>
+      <nav id="checkout-progress" aria-label="結帳進度"></nav>
+      <div class="checkout-layout">
+        <aside class="checkout-sidebar" aria-label="金額與商品摘要">
+          <details open id="checkout-summary">
+            <summary><span>訂單摘要</span><strong id="summary-amount"></strong></summary>
+            <div id="summary-body"></div>
+          </details>
+        </aside>
+        <section id="lesson-content" class="checkout-panel" aria-labelledby="checkout-title"></section>
+      </div>
+      <noscript>請開啟 JavaScript 以使用購物車與結帳。</noscript>
+    </div>
+  </main>
+</body>
+</html>
